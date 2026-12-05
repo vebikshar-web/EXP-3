@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |Vebiksha R | **Reg. No.:** |26017106 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |27/11/2026 | **Batch / Section:** |CSE |
 
 ---
 
